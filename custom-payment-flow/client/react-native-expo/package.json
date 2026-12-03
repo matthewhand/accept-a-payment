@@ -34,13 +34,16 @@
     "@wdio/mocha-framework": "10.2.0",
     "@wdio/spec-reporter": "10.2.0",
     "appium": "4.0.0",
-    "appium-uiautomator2-driver": "10.4.2",
+    "appium-uiautomator2-driver": "git+https://github.com/appium/appium-uiautomator2-driver.git#d3e6fef68ad6b05f6a4b0f6c6e96982dc6f262dd",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3"
   },
   "overrides": {
     "glob@>=13.0.5 <14.0.6": "14.0.6",
     "cross-spawn@>=7.0.0 <7.1.0": "7.1.2",
-    "ws@>=8.0.0 <8.23.0": "8.23.0"
+    "ws@>=8.0.0 <8.23.0": "8.23.0",
+    "minimatch@>=7": "11.0.10",
+    "node-forge@<=1.4.3": "1.4.4",
+    "terser@>=5.0.0 <5.51.3": "5.51.3"
   }
 }
